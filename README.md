@@ -176,6 +176,7 @@ An extensive list of highly-rated DevOps tools for various purposes including CI
 - [CircleCI](https://circleci.com/) - A powerful Continuous Integration tool that enables you to automate your software builds, tests, and deployments.
 - [Jenkins](https://www.jenkins.io/) - An open-source automation server that offers a wide variety of plugins to support building, deploying, and automating any project.
 - [Red Hat Ansible Automation Platform](https://www.ansible.com/) - A powerful infrastructure automation tool that allows you to manage all your services and infrastructure effortlessly.
+- [KubeStellar Console](https://github.com/kubestellar/console) :star2:: Open source AI-powered multi-cluster Kubernetes dashboard for hybrid edge and cloud environments. Provides real-time observability, 20+ CNCF integrations (Argo, Kyverno, Prometheus, Grafana, Istio, Flux, Falco, OPA/Gatekeeper), and AI-guided cluster operations. CNCF Sandbox project (Apache 2.0).
 
 ## Conferences & Events
 
