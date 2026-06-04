@@ -235,3 +235,4 @@ An extensive list of highly-rated DevOps tools for various purposes including CI
 ---
 
 This initial version of the Awesome List was generated with the help of the [Awesome List Generator](https://github.com/alialsaeedi19/GPT-Awesome-List-Maker). It's an open-source Python package that uses the power of GPT models to automatically curate and generate starting points for resource lists related to a specific topic. 
+- [BreakShield CI](https://breakshield-ci.vercel.app) - Catches breaking API changes before merge using AST analysis. Risk scoring, consumer detection, AI auto-fix.
