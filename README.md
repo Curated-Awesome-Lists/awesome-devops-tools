@@ -15,6 +15,7 @@ A curated list of incredible tools designed to empower developers and system adm
 - [Slides & Presentations](#slides-&-presentations)
 - [Podcasts](#podcasts)
 
+- [TWZRD Agent Intel](https://intel.twzrd.xyz) - MCP server for AI agent trust scoring and x402 payment preflight verification. Verify AI agent wallet identity on Solana before micropayments. Zero-install: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
 ## GitHub projects
 
 - [The Moby Project](https://github.com/moby/moby) :star2:: The Moby Project is a collaborative project for the container ecosystem to assemble container-based systems.
