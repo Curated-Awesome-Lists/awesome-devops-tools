@@ -37,6 +37,7 @@ A curated list of incredible tools designed to empower developers and system adm
 - [StackStorm](https://github.com/StackStorm/st2) :cloud_with_lightning: - StackStorm (aka "IFTTT for Ops") is event-driven automation for auto-remediation, incident responses, troubleshooting, deployments, and more for DevOps and SREs.
 - [OpenStack](https://github.com/openstack/openstack) :cloud: - Repository tracking all OpenStack repositories as submodules. Mirror of code maintained at opendev.org.
 - [Apache Maven](https://github.com/apache/maven) :coffee: - Apache Maven core.
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) :star2:: Self-hosted website monitor with uptime and response-time history, TLS certificate and domain expiry checks, and public status pages.
 
 ## Articles & Blogs
 
